@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OLX Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="premium-nav">
+        <div class="nav-content">
+            <div class="logo" onclick="goHome()">OLX<span>.PK</span></div>
+            <div class="search-container">
+                <input type="text" id="find" placeholder="Search for masterpieces...">
+                <button onclick="handleSearch()">Search</button>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-login">Sign In</button>
+                <button class="btn-sell">+ Create Listing</button>
+            </div>
+        </div>
+    </nav>
+
+    <div id="sort-section" class="filter-wrapper">
+        <div class="sort-group">
+            <button class="chip" onclick="sortProducts('low')">Price: Low to High</button>
+            <button class="chip" onclick="sortProducts('high')">Price: High to Low</button>
+        </div>
+    </div>
+
+    <main class="main-viewport">
+        <div id="home-view" class="fade-in">
+            <h2 class="section-title">Curated For You</h2>
+            <div id="product-grid" class="luxury-grid"></div>
+        </div>
+
+        <div id="detail-view" style="display: none;">
+            <div id="detail-content"></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
